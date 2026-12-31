@@ -1,0 +1,14 @@
+{
+  "source": "health",
+  "links": {
+    "bannergress": "https://www.bannergress.com/banner/%E6%B8%85%E9%99%A2%E6%9C%AC%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9C%96-a966",
+    "telegram": "https://t.me/QingMingFestival_1152missions"
+  },
+  "scroll": {
+    "startRow": 94
+  },
+  "locations": true,
+  "feedbackForm": null,
+  "steps": true,
+  "passphrases": true
+}

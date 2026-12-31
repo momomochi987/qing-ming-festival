@@ -1,0 +1,2033 @@
+[
+  {
+    "id": "0003-2",
+    "missionId": "0003",
+    "step": 2,
+    "portal": "至聖先師孔子造像",
+    "question": "請問孔子學說通常被歸類為下列哪一家?1.儒家 2.我家 3.全家",
+    "answer": "1",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0005-1",
+    "missionId": "0005",
+    "step": 1,
+    "portal": "天下為公",
+    "question": "請問故宮全名為?\n1.國立故宮博物院\n2.王立故宮博物院\n3.市立故宮博物院",
+    "answer": "1",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0049-1",
+    "missionId": "0049",
+    "step": 1,
+    "portal": "圓 心"
+  },
+  {
+    "id": "0075-1",
+    "missionId": "0075",
+    "step": 1,
+    "portal": "中正紀念堂-環境教育",
+    "question": "How many 環境教育",
+    "sources": {
+      "question": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0116-6",
+    "missionId": "0116",
+    "step": 6,
+    "portal": "板橋農村公園水車",
+    "answer": "家人作綠水遊藝史",
+    "hint": "江子翠農村公園的農村八景，請用八個中文字回答。",
+    "wikiSource": "https://ingress.fandom.com/zh/wiki/Mission:%E6%B8%85%E9%99%A2%E6%9C%AC%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9C%96",
+    "sources": {
+      "answer": [
+        "excel",
+        "wiki"
+      ],
+      "hint": [
+        "wiki"
+      ]
+    }
+  },
+  {
+    "id": "0117-6",
+    "missionId": "0117",
+    "step": 6,
+    "portal": "十二生肖：狗"
+  },
+  {
+    "id": "0135-6",
+    "missionId": "0135",
+    "step": 6,
+    "portal": "捷運府中站一號出口"
+  },
+  {
+    "id": "0222-6",
+    "missionId": "0222",
+    "step": 6,
+    "portal": "中原大學中正樓",
+    "question": "Plz go back and type \"＿＿＿\".",
+    "answer": "YES",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0245-1",
+    "missionId": "0245",
+    "step": 1,
+    "portal": "鵝掌花電箱"
+  },
+  {
+    "id": "0246-6",
+    "missionId": "0246",
+    "step": 6,
+    "portal": "新竹車站 Hsinchu Station",
+    "question": "Congratulations, you have completed the missions in Taoyuan city!! Plz type \"＿＿＿\". \nNext mission is located at National Tsing Hua University!!",
+    "answer": "YES",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0288-7",
+    "missionId": "0288",
+    "step": 7,
+    "portal": "曲渡清波"
+  },
+  {
+    "id": "0288-8",
+    "missionId": "0288",
+    "step": 8,
+    "portal": "B Down C To Go"
+  },
+  {
+    "id": "0315-7",
+    "missionId": "0315",
+    "step": 7,
+    "portal": "雕塑公園",
+    "answer": "0315",
+    "hint": "碎片編號就是這個任務的四位數編號。",
+    "wikiSource": "https://ingress.fandom.com/zh/wiki/Mission:%E6%B8%85%E9%99%A2%E6%9C%AC%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9C%96",
+    "sources": {
+      "answer": [
+        "excel",
+        "wiki"
+      ],
+      "hint": [
+        "wiki"
+      ]
+    }
+  },
+  {
+    "id": "0337-1",
+    "missionId": "0337",
+    "step": 1,
+    "portal": "踏印"
+  },
+  {
+    "id": "0355-9",
+    "missionId": "0355",
+    "step": 9,
+    "portal": "溜滑梯"
+  },
+  {
+    "id": "0369-8",
+    "missionId": "0369",
+    "step": 8,
+    "portal": "臺中公園派出所"
+  },
+  {
+    "id": "0371-7",
+    "missionId": "0371",
+    "step": 7,
+    "portal": "孔子"
+  },
+  {
+    "id": "0372-7",
+    "missionId": "0372",
+    "step": 7,
+    "portal": "台中公園涼亭ㄧ"
+  },
+  {
+    "id": "0379-7",
+    "missionId": "0379",
+    "step": 7,
+    "portal": "台中公園小葉南洋杉"
+  },
+  {
+    "id": "0380-8",
+    "missionId": "0380",
+    "step": 8,
+    "portal": "臺中公園馬雕像"
+  },
+  {
+    "id": "0383-7",
+    "missionId": "0383",
+    "step": 7,
+    "portal": "蓮花荷葉壁畫"
+  },
+  {
+    "id": "0563-6",
+    "missionId": "0563",
+    "step": 6,
+    "portal": "聖和堂牌樓",
+    "answer": "a",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0570-2",
+    "missionId": "0570",
+    "step": 2,
+    "portal": "暨南大學學人會館",
+    "answer": "A",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0575-6",
+    "missionId": "0575",
+    "step": 6,
+    "portal": "NCNU - 生之初",
+    "answer": "A",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0578-1",
+    "missionId": "0578",
+    "step": 1,
+    "portal": "小燈",
+    "answer": "1995",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0588-6",
+    "missionId": "0588",
+    "step": 6,
+    "portal": "石碑1",
+    "answer": "A",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0589-1",
+    "missionId": "0589",
+    "step": 1,
+    "portal": "慈恩塔步道"
+  },
+  {
+    "id": "0595-2",
+    "missionId": "0595",
+    "step": 2,
+    "portal": "斗六車站 Douliu Station"
+  },
+  {
+    "id": "0597-6",
+    "missionId": "0597",
+    "step": 6,
+    "portal": "Fun輕鬆"
+  },
+  {
+    "id": "0599-4",
+    "missionId": "0599",
+    "step": 4,
+    "portal": "雲林科大-工程學院大理石"
+  },
+  {
+    "id": "0601-6",
+    "missionId": "0601",
+    "step": 6,
+    "portal": "舞雕塑"
+  },
+  {
+    "id": "0650-1",
+    "missionId": "0650",
+    "step": 1,
+    "portal": "他里霧生活美學館塗鴉"
+  },
+  {
+    "id": "0650-2",
+    "missionId": "0650",
+    "step": 2,
+    "portal": "他里霧文化園區-他里霧生活美學館"
+  },
+  {
+    "id": "0650-3",
+    "missionId": "0650",
+    "step": 3,
+    "portal": "休息區"
+  },
+  {
+    "id": "0650-4",
+    "missionId": "0650",
+    "step": 4,
+    "portal": "斗南車站-台糖小火車"
+  },
+  {
+    "id": "0650-5",
+    "missionId": "0650",
+    "step": 5,
+    "portal": null
+  },
+  {
+    "id": "0650-6",
+    "missionId": "0650",
+    "step": 6,
+    "portal": "斗南車站 Dounan Station"
+  },
+  {
+    "id": "0655-1",
+    "missionId": "0655",
+    "step": 1,
+    "portal": "北門驛"
+  },
+  {
+    "id": "0655-2",
+    "missionId": "0655",
+    "step": 2,
+    "portal": "公共藝術：望樹天年"
+  },
+  {
+    "id": "0655-3",
+    "missionId": "0655",
+    "step": 3,
+    "portal": "望樹天年"
+  },
+  {
+    "id": "0655-4",
+    "missionId": "0655",
+    "step": 4,
+    "portal": "音符融合藝術"
+  },
+  {
+    "id": "0655-5",
+    "missionId": "0655",
+    "step": 5,
+    "portal": null
+  },
+  {
+    "id": "0655-6",
+    "missionId": "0655",
+    "step": 6,
+    "portal": "天倫之樂"
+  },
+  {
+    "id": "0656-1",
+    "missionId": "0656",
+    "step": 1,
+    "portal": "嘉義市立博物館 Chiayi Municipal Museum"
+  },
+  {
+    "id": "0657-1",
+    "missionId": "0657",
+    "step": 1,
+    "portal": "嘉義市立博物館 - 錐螺化石"
+  },
+  {
+    "id": "0658-6",
+    "missionId": "0658",
+    "step": 6,
+    "portal": null
+  },
+  {
+    "id": "0659-2",
+    "missionId": "0659",
+    "step": 2,
+    "portal": "嘉義市音樂廳"
+  },
+  {
+    "id": "0660-1",
+    "missionId": "0660",
+    "step": 1,
+    "portal": "嘉義市政府文化局 - 陳澄波雕像"
+  },
+  {
+    "id": "0661-1",
+    "missionId": "0661",
+    "step": 1,
+    "portal": "漂流木藝術"
+  },
+  {
+    "id": "0662-2",
+    "missionId": "0662",
+    "step": 2,
+    "portal": "金屬人裝飾"
+  },
+  {
+    "id": "0663-1",
+    "missionId": "0663",
+    "step": 1,
+    "portal": "公共藝術：望樹天年"
+  },
+  {
+    "id": "0664-1",
+    "missionId": "0664",
+    "step": 1,
+    "portal": "阿里山林業村 (Alishan Village)"
+  },
+  {
+    "id": "0665-6",
+    "missionId": "0665",
+    "step": 6,
+    "portal": "北門驛"
+  },
+  {
+    "id": "0667-1",
+    "missionId": "0667",
+    "step": 1,
+    "portal": "檜意森活村巨石"
+  },
+  {
+    "id": "0668-6",
+    "missionId": "0668",
+    "step": 6,
+    "portal": "歐洲人剪影裝置藝術"
+  },
+  {
+    "id": "0670-4",
+    "missionId": "0670",
+    "step": 4,
+    "portal": null
+  },
+  {
+    "id": "0671-4",
+    "missionId": "0671",
+    "step": 4,
+    "portal": "二二八紀念館紀念碑"
+  },
+  {
+    "id": "0672-1",
+    "missionId": "0672",
+    "step": 1,
+    "portal": "展覽牆"
+  },
+  {
+    "id": "0672-3",
+    "missionId": "0672",
+    "step": 3,
+    "portal": "特殊裝飾"
+  },
+  {
+    "id": "0674-6",
+    "missionId": "0674",
+    "step": 6,
+    "portal": "嘉義公園"
+  },
+  {
+    "id": "0676-1",
+    "missionId": "0676",
+    "step": 1,
+    "portal": "嘉義公園"
+  },
+  {
+    "id": "0677-3",
+    "missionId": "0677",
+    "step": 3,
+    "portal": "朱雀門"
+  },
+  {
+    "id": "0678-8",
+    "missionId": "0678",
+    "step": 8,
+    "portal": "四方圓形拱門"
+  },
+  {
+    "id": "0679-1",
+    "missionId": "0679",
+    "step": 1,
+    "portal": "諸羅拱門"
+  },
+  {
+    "id": "0679-3",
+    "missionId": "0679",
+    "step": 3,
+    "portal": "嘉義神社手水舍"
+  },
+  {
+    "id": "0680-1",
+    "missionId": "0680",
+    "step": 1,
+    "portal": "參集所"
+  },
+  {
+    "id": "0681-8",
+    "missionId": "0681",
+    "step": 8,
+    "portal": "瓢虫溜滑梯"
+  },
+  {
+    "id": "0682-1",
+    "missionId": "0682",
+    "step": 1,
+    "portal": "三角橋"
+  },
+  {
+    "id": "0683-3",
+    "missionId": "0683",
+    "step": 3,
+    "portal": "大型棋盤"
+  },
+  {
+    "id": "0684-3",
+    "missionId": "0684",
+    "step": 3,
+    "portal": "麒麟"
+  },
+  {
+    "id": "0685-5",
+    "missionId": "0685",
+    "step": 5,
+    "portal": "嘉義市立棒球場",
+    "answer": "1",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0686-2",
+    "missionId": "0686",
+    "step": 2,
+    "portal": "七虎耀諸羅",
+    "answer": "7",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0687-2",
+    "missionId": "0687",
+    "step": 2,
+    "portal": "石獅子",
+    "answer": "1",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0688-2",
+    "missionId": "0688",
+    "step": 2,
+    "portal": "當心行人石雕",
+    "answer": "1",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0689-1",
+    "missionId": "0689",
+    "step": 1,
+    "portal": "天下為公",
+    "answer": "4",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0689-2",
+    "missionId": "0689",
+    "step": 2,
+    "portal": "綠色尿尿小童",
+    "answer": "2",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0689-3",
+    "missionId": "0689",
+    "step": 3,
+    "portal": "福康安紀功碑",
+    "answer": "6",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0689-4",
+    "missionId": "0689",
+    "step": 4,
+    "portal": "造型拱門",
+    "answer": "8",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0689-5",
+    "missionId": "0689",
+    "step": 5,
+    "portal": "帥氣變電箱",
+    "answer": "9",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0689-6",
+    "missionId": "0689",
+    "step": 6,
+    "portal": "紅色亭",
+    "answer": "2",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0690-6",
+    "missionId": "0690",
+    "step": 6,
+    "portal": "小石龜",
+    "answer": "1",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0691-5",
+    "missionId": "0691",
+    "step": 5,
+    "portal": null
+  },
+  {
+    "id": "0692-4",
+    "missionId": "0692",
+    "step": 4,
+    "portal": "鯨魚造型湖中石",
+    "answer": "1",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0693-5",
+    "missionId": "0693",
+    "step": 5,
+    "portal": "善園橋"
+  },
+  {
+    "id": "0694-5",
+    "missionId": "0694",
+    "step": 5,
+    "portal": "足球人",
+    "answer": "1",
+    "sources": {
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0695-5",
+    "missionId": "0695",
+    "step": 5,
+    "portal": "沒鹿茸的鹿群",
+    "question": "這邊的商店叫什麼",
+    "answer": "畫匣子",
+    "wikiSource": "https://ingress.fandom.com/zh/wiki/Mission:%E6%B8%85%E9%99%A2%E6%9C%AC%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9C%96",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel",
+        "wiki"
+      ]
+    }
+  },
+  {
+    "id": "0696-4",
+    "missionId": "0696",
+    "step": 4,
+    "portal": "震安宮牌樓"
+  },
+  {
+    "id": "0696-6",
+    "missionId": "0696",
+    "step": 6,
+    "portal": "環保小人偶"
+  },
+  {
+    "id": "0700-3",
+    "missionId": "0700",
+    "step": 3,
+    "portal": "跳躍的藍色音符馬賽克牆"
+  },
+  {
+    "id": "0704-6",
+    "missionId": "0704",
+    "step": 6,
+    "portal": "馬桶",
+    "question": "目前所在的這條路的路名",
+    "answer": "文化路",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0705-3",
+    "missionId": "0705",
+    "step": 3,
+    "portal": "黃色小鴨",
+    "question": "這個小鴨鴨LOGO小店【黃毛丫頭】，請問他們賣的是什麼東西?(四個字)",
+    "answer": "東山鴨頭",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0706-1",
+    "missionId": "0706",
+    "step": 1,
+    "portal": "木雕",
+    "question": "有看見門上裝飾著漂亮木雕的建築物嗎?這也是嘉義著名的小吃砂鍋魚頭的所在地喔!問題來了，請問，這間砂鍋魚頭店的店名叫什麼?",
+    "answer": "林聰明",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0708-6",
+    "missionId": "0708",
+    "step": 6,
+    "portal": "跳動音符",
+    "question": "請問您剛繞玩得這個公園叫做什麼名字?(不知道的話看左邊的PORTAL)",
+    "answer": "嘉義中央廣場",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0710-6",
+    "missionId": "0710",
+    "step": 6,
+    "portal": "嘉義客運總站",
+    "question": "請問一下您現在的所在地是什麼地方?(請看PORTAL名稱)",
+    "answer": "嘉義客運總站",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0712-6",
+    "missionId": "0712",
+    "step": 6,
+    "portal": "諸羅記玩具城",
+    "question": "有看見恐龍嗎(如果是晚上可能就無法)?這裡是一個從小生活在嘉義市就會知道的地標：恐龍。十之八九說恐龍都會知道在哪裡喔!!請問，恐龍是什麼顏色的?",
+    "answer": "綠色",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0714-6",
+    "missionId": "0714",
+    "step": 6,
+    "portal": null
+  },
+  {
+    "id": "0718-8",
+    "missionId": "0718",
+    "step": 8,
+    "portal": "重金屬搖滾樂"
+  },
+  {
+    "id": "0723-7",
+    "missionId": "0723",
+    "step": 7,
+    "portal": "婦人會館建築圖"
+  },
+  {
+    "id": "0728-8",
+    "missionId": "0728",
+    "step": 8,
+    "portal": "天鵝路燈"
+  },
+  {
+    "id": "0729-6",
+    "missionId": "0729",
+    "step": 6,
+    "portal": "南瀛鹿出"
+  },
+  {
+    "id": "0731-6",
+    "missionId": "0731",
+    "step": 6,
+    "portal": "新營車站 Xinying Station",
+    "question": "接下來要前往新市火車站，麻煩回答＿＿＿",
+    "answer": "yes",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0736-7",
+    "missionId": "0736",
+    "step": 7,
+    "portal": "遠東球"
+  },
+  {
+    "id": "0737-8",
+    "missionId": "0737",
+    "step": 8,
+    "portal": "葉滿西樓"
+  },
+  {
+    "id": "0743-6",
+    "missionId": "0743",
+    "step": 6,
+    "portal": "藝術街燈",
+    "question": "請問這所學校的名字是(兩個字)?",
+    "answer": "遠東",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0744-1",
+    "missionId": "0744",
+    "step": 1,
+    "portal": "音樂鑄鐵人",
+    "question": "請問你現在在哪裡?\nA.台南新市 B.台南新化",
+    "answer": "A",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0744-2",
+    "missionId": "0744",
+    "step": 2,
+    "portal": "維也納生活廣場",
+    "question": "請問遠東的創辦人是?\nA.王乃昌先生 B.戴謙先生",
+    "answer": "A",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0744-3",
+    "missionId": "0744",
+    "step": 3,
+    "portal": "君子三問",
+    "question": "君子三問我還有一個問題，請問遠東旁的溪較什麼名?\nA.鹽水溪 B.潭頂溪",
+    "answer": "B",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0744-6",
+    "missionId": "0744",
+    "step": 6,
+    "portal": "新市車站 Xinshi Station",
+    "question": "請問下一站該往哪？\nＡ：大橋火車站（區間）Ｂ：台南火車站",
+    "answer": "Ａ",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0745-3",
+    "missionId": "0745",
+    "step": 3,
+    "portal": "大橋站側門",
+    "question": "下一站請往南台科技大學(南台街)請填入:＿＿＿",
+    "answer": "yes",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0748-6",
+    "missionId": "0748",
+    "step": 6,
+    "portal": "南台科技大學 - 發現蘑菇",
+    "question": "請問下一站該往哪？\nＡ：永康火車站（區間）Ｂ：台南火車站後站",
+    "answer": "B",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0763-6",
+    "missionId": "0763",
+    "step": 6,
+    "portal": "National Cheng Kung University",
+    "question": "下一站是台南火車站前站喔!!!請輸入:＿＿＿",
+    "answer": "yes",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0764-6",
+    "missionId": "0764",
+    "step": 6,
+    "portal": "台南大飯店",
+    "question": "下一站是哪裡呢?\nA.文學館/孔廟 B.安平古堡",
+    "answer": "A",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0773-6",
+    "missionId": "0773",
+    "step": 6,
+    "portal": "明延平郡王祠",
+    "question": "下一站為哪呢?\nA.赤崁樓 B.林默娘公園",
+    "answer": "B",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0777-4",
+    "missionId": "0777",
+    "step": 4,
+    "portal": "原住民巨岩",
+    "question": "你現在在哪裡?\nA.原住民公園 B.水萍塭公園",
+    "answer": "A",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0777-6",
+    "missionId": "0777",
+    "step": 6,
+    "portal": null
+  },
+  {
+    "id": "0782-5",
+    "missionId": "0782",
+    "step": 5,
+    "portal": "文朱殿",
+    "question": "這個點的名字是?(三個字)",
+    "answer": "文朱殿",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0782-6",
+    "missionId": "0782",
+    "step": 6,
+    "portal": "安平舊聚落歷史公園",
+    "question": "下一站是?\nA.赤崁樓 B.水萍塭公園",
+    "answer": "B",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0786-6",
+    "missionId": "0786",
+    "step": 6,
+    "portal": "水萍塭公園"
+  },
+  {
+    "id": "0796-3",
+    "missionId": "0796",
+    "step": 3,
+    "portal": null
+  },
+  {
+    "id": "0796-6",
+    "missionId": "0796",
+    "step": 6,
+    "portal": "臺南祀典大天后宮-梳妝樓",
+    "question": "下一站是?\nA.吳園 B.安平城隍廟",
+    "answer": "A",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0800-6",
+    "missionId": "0800",
+    "step": 6,
+    "portal": "台南郵局 總局",
+    "question": "下一站在哪?\nA.台南公園(公園南路起點) B.東安坊",
+    "answer": "A",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0802-6",
+    "missionId": "0802",
+    "step": 6,
+    "portal": "Lake Box",
+    "question": "恭喜你快要完成台南地區的任務了!!!下一站是台南文創宅院!!請直接輸入:＿＿＿",
+    "answer": "yes",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0804-6",
+    "missionId": "0804",
+    "step": 6,
+    "portal": "聚",
+    "question": "下一站為哪?\nA.高雄左營高鐵站 B.高雄西子灣",
+    "answer": "A",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0817-1",
+    "missionId": "0817",
+    "step": 1,
+    "portal": "史特龍機關槍"
+  },
+  {
+    "id": "0819-1",
+    "missionId": "0819",
+    "step": 1,
+    "portal": "火車頭"
+  },
+  {
+    "id": "0820-4",
+    "missionId": "0820",
+    "step": 4,
+    "portal": "中山堂"
+  },
+  {
+    "id": "0823-2",
+    "missionId": "0823",
+    "step": 2,
+    "portal": "元極廟北極亭"
+  },
+  {
+    "id": "0828-3",
+    "missionId": "0828",
+    "step": 3,
+    "portal": "高雄市物產館"
+  },
+  {
+    "id": "0831-4",
+    "missionId": "0831",
+    "step": 4,
+    "portal": "原生植物園"
+  },
+  {
+    "id": "0832-6",
+    "missionId": "0832",
+    "step": 6,
+    "portal": "筊白筍"
+  },
+  {
+    "id": "0837-5",
+    "missionId": "0837",
+    "step": 5,
+    "portal": null
+  },
+  {
+    "id": "0841-2",
+    "missionId": "0841",
+    "step": 2,
+    "portal": "牛頭, Gushan 02"
+  },
+  {
+    "id": "0842-5",
+    "missionId": "0842",
+    "step": 5,
+    "portal": "高雄美術館 - 當心氣功"
+  },
+  {
+    "id": "0844-3",
+    "missionId": "0844",
+    "step": 3,
+    "portal": "兒童美術館指示牌"
+  },
+  {
+    "id": "0854-6",
+    "missionId": "0854",
+    "step": 6,
+    "portal": "高雄駁二藝術特區 - 門與窗彩繪牆"
+  },
+  {
+    "id": "0861-1",
+    "missionId": "0861",
+    "step": 1,
+    "portal": "葉石濤先生小傳"
+  },
+  {
+    "id": "0864-3",
+    "missionId": "0864",
+    "step": 3,
+    "portal": "高雄捷運中央公園站"
+  },
+  {
+    "id": "0881-5",
+    "missionId": "0881",
+    "step": 5,
+    "portal": "國立高雄師範大學 和平校區"
+  },
+  {
+    "id": "0882-5",
+    "missionId": "0882",
+    "step": 5,
+    "portal": "至真堂二館"
+  },
+  {
+    "id": "0883-5",
+    "missionId": "0883",
+    "step": 5,
+    "portal": "文化中心-至真堂三館"
+  },
+  {
+    "id": "0889-2",
+    "missionId": "0889",
+    "step": 2,
+    "portal": "生態管制區"
+  },
+  {
+    "id": "0889-5",
+    "missionId": "0889",
+    "step": 5,
+    "portal": "自然探索林區"
+  },
+  {
+    "id": "0890-5",
+    "missionId": "0890",
+    "step": 5,
+    "portal": "錫蘭橄欖"
+  },
+  {
+    "id": "0896-2",
+    "missionId": "0896",
+    "step": 2,
+    "portal": "余光中〈西灣黃昏〉"
+  },
+  {
+    "id": "0897-6",
+    "missionId": "0897",
+    "step": 6,
+    "portal": "衛武營國家藝術文化中心"
+  },
+  {
+    "id": "0913-4",
+    "missionId": "0913",
+    "step": 4,
+    "portal": "彩色地畫"
+  },
+  {
+    "id": "0921-5",
+    "missionId": "0921",
+    "step": 5,
+    "portal": "金獅湖"
+  },
+  {
+    "id": "0964-1",
+    "missionId": "0964",
+    "step": 1,
+    "portal": "圓形表演場",
+    "question": "這裡是哪個遺址的所在區域? (A)圓山遺址(B)左鎮遺址(C)卑南遺址(D)漢本遺址",
+    "answer": "C",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0966-6",
+    "missionId": "0966",
+    "step": 6,
+    "portal": "台東博愛浸信會"
+  },
+  {
+    "id": "0967-1",
+    "missionId": "0967",
+    "step": 1,
+    "portal": "森林公園",
+    "question": "這裡位於哪一條大道上?",
+    "answer": "馬亨亨大道",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0969-1",
+    "missionId": "0969",
+    "step": 1,
+    "portal": "泰雅蛇亭",
+    "question": "這座建築有幾層樓高?(數字即可)",
+    "answer": "4",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0973-5",
+    "missionId": "0973",
+    "step": 5,
+    "portal": "The Rabbit",
+    "question": "這是甚麼動物?(_ _)",
+    "answer": "兔子",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0974-5",
+    "missionId": "0974",
+    "step": 5,
+    "portal": "Morakot / 莫拉克",
+    "question": "莫拉克颱風造成臺灣半世紀以來最嚴重的水災，又稱?( _ _ _ _ )",
+    "answer": "八八水災",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "0974-6",
+    "missionId": "0974",
+    "step": 6,
+    "portal": "Wood Sculpture"
+  },
+  {
+    "id": "0976-6",
+    "missionId": "0976",
+    "step": 6,
+    "portal": "靈修淨思園"
+  },
+  {
+    "id": "0977-6",
+    "missionId": "0977",
+    "step": 6,
+    "portal": "夢中的步蛇"
+  },
+  {
+    "id": "0978-7",
+    "missionId": "0978",
+    "step": 7,
+    "portal": "藍晒圖"
+  },
+  {
+    "id": "0979-5",
+    "missionId": "0979",
+    "step": 5,
+    "portal": "台東鐵道藝術村"
+  },
+  {
+    "id": "0980-5",
+    "missionId": "0980",
+    "step": 5,
+    "portal": "文化里公園"
+  },
+  {
+    "id": "0982-5",
+    "missionId": "0982",
+    "step": 5,
+    "portal": "ㄓㄨˋㄐㄩㄣ ㄌㄩˇㄊㄨˊㄩˊㄎㄨㄞˋ"
+  },
+  {
+    "id": "0982-6",
+    "missionId": "0982",
+    "step": 6,
+    "portal": "鐵道藝術村"
+  },
+  {
+    "id": "0983-1",
+    "missionId": "0983",
+    "step": 1,
+    "portal": "鐵道藝術村"
+  },
+  {
+    "id": "0984-6",
+    "missionId": "0984",
+    "step": 6,
+    "portal": "紅色繭"
+  },
+  {
+    "id": "0985-6",
+    "missionId": "0985",
+    "step": 6,
+    "portal": "兔子開車變電箱"
+  },
+  {
+    "id": "0986-1",
+    "missionId": "0986",
+    "step": 1,
+    "portal": "兔子開車變電箱"
+  },
+  {
+    "id": "0986-6",
+    "missionId": "0986",
+    "step": 6,
+    "portal": "杜威震紀念公園"
+  },
+  {
+    "id": "0987-6",
+    "missionId": "0987",
+    "step": 6,
+    "portal": "老當益壯"
+  },
+  {
+    "id": "0988-6",
+    "missionId": "0988",
+    "step": 6,
+    "portal": "蘭嶼圖騰哇啦啦"
+  },
+  {
+    "id": "0989-6",
+    "missionId": "0989",
+    "step": 6,
+    "portal": "觀音遠眺涼亭"
+  },
+  {
+    "id": "0990-6",
+    "missionId": "0990",
+    "step": 6,
+    "portal": "臺東故事館"
+  },
+  {
+    "id": "0991-1",
+    "missionId": "0991",
+    "step": 1,
+    "portal": "花蓮車站 Hualien Station"
+  },
+  {
+    "id": "0991-2",
+    "missionId": "0991",
+    "step": 2,
+    "portal": "花蓮車站 神奇石"
+  },
+  {
+    "id": "0991-3",
+    "missionId": "0991",
+    "step": 3,
+    "portal": "花蓮火車站 人之旅"
+  },
+  {
+    "id": "0991-4",
+    "missionId": "0991",
+    "step": 4,
+    "portal": "花蓮車站第一月台"
+  },
+  {
+    "id": "0991-5",
+    "missionId": "0991",
+    "step": 5,
+    "portal": "花蓮車站第一月台 大理石"
+  },
+  {
+    "id": "0992-1",
+    "missionId": "0992",
+    "step": 1,
+    "portal": "花蓮遊客服務中心"
+  },
+  {
+    "id": "0993-1",
+    "missionId": "0993",
+    "step": 1,
+    "portal": "八卦樹園"
+  },
+  {
+    "id": "0994-1",
+    "missionId": "0994",
+    "step": 1,
+    "portal": "花蓮中山公園 石雕"
+  },
+  {
+    "id": "0995-1",
+    "missionId": "0995",
+    "step": 1,
+    "portal": "花蓮中山公園 三角錐座椅"
+  },
+  {
+    "id": "0995-4",
+    "missionId": "0995",
+    "step": 4,
+    "portal": "粉紅愛心小馬車"
+  },
+  {
+    "id": "0995-5",
+    "missionId": "0995",
+    "step": 5,
+    "portal": "花蓮中山公園 青銅樹"
+  },
+  {
+    "id": "0995-6",
+    "missionId": "0995",
+    "step": 6,
+    "portal": "花蓮市中山公園"
+  },
+  {
+    "id": "0998-1",
+    "missionId": "0998",
+    "step": 1,
+    "portal": "佛教慈濟大學"
+  },
+  {
+    "id": "0998-3",
+    "missionId": "0998",
+    "step": 3,
+    "portal": "Buddhist Tzu Chi University"
+  },
+  {
+    "id": "0999-1",
+    "missionId": "0999",
+    "step": 1,
+    "portal": "真柏"
+  },
+  {
+    "id": "1000-1",
+    "missionId": "1000",
+    "step": 1,
+    "portal": "慈濟大學 校本部操場"
+  },
+  {
+    "id": "1001-1",
+    "missionId": "1001",
+    "step": 1,
+    "portal": "慈濟大學 模擬醫學中心"
+  },
+  {
+    "id": "1002-1",
+    "missionId": "1002",
+    "step": 1,
+    "portal": "慈濟大學 大愛樓"
+  },
+  {
+    "id": "1003-1",
+    "missionId": "1003",
+    "step": 1,
+    "portal": "大花紫葳"
+  },
+  {
+    "id": "1004-1",
+    "missionId": "1004",
+    "step": 1,
+    "portal": "慈濟大學 叢林小屋"
+  },
+  {
+    "id": "1005-1",
+    "missionId": "1005",
+    "step": 1,
+    "portal": "慈濟大學 社區志工雕像"
+  },
+  {
+    "id": "1006-1",
+    "missionId": "1006",
+    "step": 1,
+    "portal": "石雕扶手"
+  },
+  {
+    "id": "1007-1",
+    "missionId": "1007",
+    "step": 1,
+    "portal": "慈濟大學 - 骨髓捐贈雕像"
+  },
+  {
+    "id": "1008-1",
+    "missionId": "1008",
+    "step": 1,
+    "portal": "慈濟大學 - 上人與慈濟人雕像"
+  },
+  {
+    "id": "1009-1",
+    "missionId": "1009",
+    "step": 1,
+    "portal": "慈濟大學 濟弱扶貧雕像"
+  },
+  {
+    "id": "1010-1",
+    "missionId": "1010",
+    "step": 1,
+    "portal": "慈濟大學 楓香解說牌"
+  },
+  {
+    "id": "1010-6",
+    "missionId": "1010",
+    "step": 6,
+    "portal": "慈大正門海馬變電箱"
+  },
+  {
+    "id": "1014-1",
+    "missionId": "1014",
+    "step": 1,
+    "portal": "自由廣場水池"
+  },
+  {
+    "id": "1014-2",
+    "missionId": "1014",
+    "step": 2,
+    "portal": "花蓮市自由廣場"
+  },
+  {
+    "id": "1014-3",
+    "missionId": "1014",
+    "step": 3,
+    "portal": "花蓮舊監獄 崗哨"
+  },
+  {
+    "id": "1015-1",
+    "missionId": "1015",
+    "step": 1,
+    "portal": "舊花蓮監獄遺蹟"
+  },
+  {
+    "id": "1015-2",
+    "missionId": "1015",
+    "step": 2,
+    "portal": "花蓮自由廣場 金字塔"
+  },
+  {
+    "id": "1015-3",
+    "missionId": "1015",
+    "step": 3,
+    "portal": "花蓮自由廣場 達悟族地磚"
+  },
+  {
+    "id": "1015-4",
+    "missionId": "1015",
+    "step": 4,
+    "portal": "自由廣場水池"
+  },
+  {
+    "id": "1015-5",
+    "missionId": "1015",
+    "step": 5,
+    "portal": "花蓮市自由廣場"
+  },
+  {
+    "id": "1016-1",
+    "missionId": "1016",
+    "step": 1,
+    "portal": "花蓮國安郵局 魷魚椅"
+  },
+  {
+    "id": "1020-1",
+    "missionId": "1020",
+    "step": 1,
+    "portal": "花蓮文創 原創概念藝廊"
+  },
+  {
+    "id": "1021-1",
+    "missionId": "1021",
+    "step": 1,
+    "portal": "花蓮文創 乙皮畫廊"
+  },
+  {
+    "id": "1022-1",
+    "missionId": "1022",
+    "step": 1,
+    "portal": "花蓮文創 雙球"
+  },
+  {
+    "id": "1023-1",
+    "missionId": "1023",
+    "step": 1,
+    "portal": "花蓮文創"
+  },
+  {
+    "id": "1037-1",
+    "missionId": "1037",
+    "step": 1,
+    "portal": "新城誌"
+  },
+  {
+    "id": "1038-1",
+    "missionId": "1038",
+    "step": 1,
+    "portal": "蓋婭的凝視"
+  },
+  {
+    "id": "1039-1",
+    "missionId": "1039",
+    "step": 1,
+    "portal": "幻覺之門的冥想"
+  },
+  {
+    "id": "1040-1",
+    "missionId": "1040",
+    "step": 1,
+    "portal": "花蓮文化中心 太魯閣狹谷"
+  },
+  {
+    "id": "1041-1",
+    "missionId": "1041",
+    "step": 1,
+    "portal": "樹影 Shadow of Tree"
+  },
+  {
+    "id": "1042-1",
+    "missionId": "1042",
+    "step": 1,
+    "portal": "豐年"
+  },
+  {
+    "id": "1042-6",
+    "missionId": "1042",
+    "step": 6,
+    "portal": "花蓮文化中心 境界"
+  },
+  {
+    "id": "1045-1",
+    "missionId": "1045",
+    "step": 1,
+    "portal": "害羞"
+  },
+  {
+    "id": "1046-1",
+    "missionId": "1046",
+    "step": 1,
+    "portal": "還是石頭"
+  },
+  {
+    "id": "1050-6",
+    "missionId": "1050",
+    "step": 6,
+    "portal": "花蓮車站 Hualien Station"
+  },
+  {
+    "id": "1062-1",
+    "missionId": "1062",
+    "step": 1,
+    "portal": "要相愛的三尾海豚寶寶跳呀跳"
+  },
+  {
+    "id": "1081-6",
+    "missionId": "1081",
+    "step": 6,
+    "portal": "湖山福德廟"
+  },
+  {
+    "id": "1083-6",
+    "missionId": "1083",
+    "step": 6,
+    "portal": "方塊長頸鹿"
+  },
+  {
+    "id": "1084-6",
+    "missionId": "1084",
+    "step": 6,
+    "portal": "Green Suit Case"
+  },
+  {
+    "id": "1085-6",
+    "missionId": "1085",
+    "step": 6,
+    "portal": "（五）被抓走了"
+  },
+  {
+    "id": "1087-6",
+    "missionId": "1087",
+    "step": 6,
+    "portal": "百果樹"
+  },
+  {
+    "id": "1088-6",
+    "missionId": "1088",
+    "step": 6,
+    "portal": "宜蘭市中山公園"
+  },
+  {
+    "id": "1089-6",
+    "missionId": "1089",
+    "step": 6,
+    "portal": "獻馘碑"
+  },
+  {
+    "id": "1091-1",
+    "missionId": "1091",
+    "step": 1,
+    "portal": "原水利會前噴水池"
+  },
+  {
+    "id": "1092-6",
+    "missionId": "1092",
+    "step": 6,
+    "portal": "宜蘭美術館 Yilan Museum of Art"
+  },
+  {
+    "id": "1093-6",
+    "missionId": "1093",
+    "step": 6,
+    "portal": "保護動物人人有責"
+  },
+  {
+    "id": "1094-6",
+    "missionId": "1094",
+    "step": 6,
+    "portal": "宜蘭設治紀念館"
+  },
+  {
+    "id": "1095-6",
+    "missionId": "1095",
+    "step": 6,
+    "portal": null
+  },
+  {
+    "id": "1096-6",
+    "missionId": "1096",
+    "step": 6,
+    "portal": "新月廣場羊咩咩"
+  },
+  {
+    "id": "1097-6",
+    "missionId": "1097",
+    "step": 6,
+    "portal": "宜蘭設治紀念館"
+  },
+  {
+    "id": "1098-6",
+    "missionId": "1098",
+    "step": 6,
+    "portal": "左門神"
+  },
+  {
+    "id": "1099-6",
+    "missionId": "1099",
+    "step": 6,
+    "portal": "宜蘭美術館前鳳凌霄漢"
+  },
+  {
+    "id": "1100-6",
+    "missionId": "1100",
+    "step": 6,
+    "portal": "Dancer Statue",
+    "answer": "285",
+    "wikiSource": "https://ingress.fandom.com/zh/wiki/Mission:%E6%B8%85%E9%99%A2%E6%9C%AC%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9C%96",
+    "sources": {
+      "answer": [
+        "wiki"
+      ]
+    }
+  },
+  {
+    "id": "1101-6",
+    "missionId": "1101",
+    "step": 6,
+    "portal": null
+  },
+  {
+    "id": "1102-6",
+    "missionId": "1102",
+    "step": 6,
+    "portal": "打火英雄"
+  },
+  {
+    "id": "1103-6",
+    "missionId": "1103",
+    "step": 6,
+    "portal": "友愛塗鴉"
+  },
+  {
+    "id": "1104-6",
+    "missionId": "1104",
+    "step": 6,
+    "portal": "黃金樹"
+  },
+  {
+    "id": "1105-6",
+    "missionId": "1105",
+    "step": 6,
+    "portal": "宜蘭車站 Yilan Railway Station"
+  },
+  {
+    "id": "1106-6",
+    "missionId": "1106",
+    "step": 6,
+    "portal": "飛天小火車"
+  },
+  {
+    "id": "1107-6",
+    "missionId": "1107",
+    "step": 6,
+    "portal": "羊咩咩"
+  },
+  {
+    "id": "1108-6",
+    "missionId": "1108",
+    "step": 6,
+    "portal": "Smiling Fish"
+  },
+  {
+    "id": "1109-6",
+    "missionId": "1109",
+    "step": 6,
+    "portal": "方塊長頸鹿"
+  },
+  {
+    "id": "1110-6",
+    "missionId": "1110",
+    "step": 6,
+    "portal": "宜蘭車站 Yilan Railway Station"
+  },
+  {
+    "id": "1118-6",
+    "missionId": "1118",
+    "step": 6,
+    "portal": "蒙眼的獅子"
+  },
+  {
+    "id": "1135-6",
+    "missionId": "1135",
+    "step": 6,
+    "portal": "基隆海事公車站"
+  },
+  {
+    "id": "1137-6",
+    "missionId": "1137",
+    "step": 6,
+    "portal": "龍柱"
+  },
+  {
+    "id": "1146-6",
+    "missionId": "1146",
+    "step": 6,
+    "portal": "聖和宮"
+  },
+  {
+    "id": "1149-1",
+    "missionId": "1149",
+    "step": 1,
+    "portal": "Stone Sculpture",
+    "question": "截至2016年初止，官方認定的的台灣原住民族有幾族? 1.16 2.61 3.161",
+    "answer": "1",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  },
+  {
+    "id": "1152-5",
+    "missionId": "1152",
+    "step": 5,
+    "portal": "國立故宮博物院",
+    "question": "爽不爽?1.爽 2.不爽",
+    "answer": "1",
+    "sources": {
+      "question": [
+        "excel"
+      ],
+      "answer": [
+        "excel"
+      ]
+    }
+  }
+]
