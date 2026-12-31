@@ -59,7 +59,30 @@ test('改名、改排列、消失及缺資料各自獨立', () => {
 });
 
 test('公開清單、長卷方向與歌劇院任務來源', () => {
-  assert.deepEqual(entries.filter(b => !b.hidden).map(b => b.id), [qing.id, opera.id]);
+  const published = entries.filter(b => !b.hidden);
+  assert.deepEqual(published.map(b => b.id), [qing.id, opera.id, ...entries.filter(b => b.id.startsWith('bg-')).map(b => b.id)]);
+  assert.equal(new Set(entries.map(b => b.id)).size, entries.length);
+  for (const added of published.slice(2)) {
+    assert.match(added.id, /^bg-[a-f0-9]{16}$/);
+    const info = config(added);
+    assert.equal(info.publication, 'published');
+    assert.equal(info.source, 'health');
+    assert.equal(new URL(info.cover).origin, 'https://api.bannergress.com');
+    const imported = buildBanner(info, list(added), json(added.id + '/health'));
+    const steps = json(added.id + '/steps');
+    const guide = json(added.id + '/passphrases');
+    assert.equal(typeof json(added.id + '/contributions'), 'object');
+    assert.equal(new Set(imported.missions.map(m => m.guid)).size, added.count);
+    const expected = [];
+    for (const m of imported.missions) {
+      assert.equal(new URL(m.picture).origin, 'https://lh3.googleusercontent.com');
+      assert.ok(steps[m.id].length);
+      steps[m.id].forEach((s, i) => {
+        if (s.objective === 'enterPassphrase') expected.push([m.id, i + 1, s.portal]);
+      });
+    }
+    assert.deepEqual(guide.map(q => [q.missionId, q.step, q.portal]), expected);
+  }
   const scroll = list(qing).sort((a,b) => a.displayOrder - b.displayOrder);
   assert.deepEqual(scroll.map(m=>m.pos), snapshot.missions.map(m=>m.pos).reverse());
   const banner = buildBanner(config(opera), list(opera));
